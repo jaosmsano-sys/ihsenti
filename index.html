@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ihsenti</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- الخلفية -->
+  <div class="background"></div>
+
+  <!-- المحتوى -->
+  <div class="overlay">
+
+    <!-- العداد -->
+    <div class="counter">
+      <h2 id="timer">0 Days • 0 Hours • 0 Minutes • 0 Seconds</h2>
+      <p>Time started the moment I saw forever in your eyes</p>
+    </div>
+
+    <!-- الرسائل -->
+    <div class="chat">
+      <div class="messages" id="messages"></div>
+      <div class="input-area">
+        <input type="text" id="messageInput" placeholder="Write a message...">
+        <div class="send-btn" id="sendBtn">
+          <img src="send_btn.jpg" alt="Send">
+          <div class="emerald"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- المنشورات -->
+    <div class="posts">
+      <h3>Posts</h3>
+      <textarea id="postInput" placeholder="Write something..."></textarea>
+      <button id="postBtn">Post</button>
+      <div id="postArea"></div>
+    </div>
+
+    <!-- رسالة الاعتذار -->
+    <div class="apology-box">
+      <p>
+        im sorry for being a jerk lately. Im making you this website as an apology for my behavior in the last days.
+        I wasn't trying to avoid you, I was preparing a surprise for you — an app just for the two of us.
+        After about a week of work I realized it's not impossible, but it will take time — maybe two months.
+        I will continue this project, just not right now because I don’t have enough time.
+        I just want you to know you never left my mind and you never will.  
+        I love you in every atom.  
+        I didn’t put all my creative ideas here because I’m saving them for the real app.
+        I’m just asking my queen for forgiveness ❤️  
+        Will you forgive me?
+      </p>
+
+      <div class="choice-buttons">
+        <button id="yesBtn">Yes 💖</button>
+        <button id="noBtn">maha2ah</button>
+      </div>
+    </div>
+
+    <div id="celebration" class="hidden">
+      🎉 nhebk barcha ya toutou 💕
+    </div>
+
+  </div>
+
+  <!-- ملف الموسيقى -->
+  <audio id="loveSong" src="where is my husband.mp3" preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
